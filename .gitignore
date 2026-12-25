@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# The transactions are downloaded from the UCI repository when the notebook runs
+data/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store

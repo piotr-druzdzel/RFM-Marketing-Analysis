@@ -1,0 +1,261 @@
+{
+  "period": {
+    "first": "2010-12-01",
+    "last": "2011-12-09"
+  },
+  "raw_lines": 541909,
+  "clean_lines": 399659,
+  "cleaning": {
+    "No customer ID": 135080,
+    "Negative quantity outside a cancellation": 0,
+    "Postage, fees, discounts and manual adjustments": 1916,
+    "Unit price of zero or less": 34,
+    "Exact duplicate lines": 5220
+  },
+  "no_customer_value_share": 0.1357,
+  "cancellation_lines": 8506,
+  "cancellation_share_of_orders": 0.054,
+  "stock_corrections": 1336,
+  "stock_corrections_with_customer": 0,
+  "largest_cancellations": [
+    {
+      "units": 80995,
+      "minutes_after_order": 12.0
+    },
+    {
+      "units": 74215,
+      "minutes_after_order": 16.0
+    }
+  ],
+  "customers_only_cancelled": 28,
+  "customers_not_positive": 14,
+  "customers": 4320,
+  "net_revenue": 8269637.32,
+  "top_share": {
+    "top 1%": 0.3036,
+    "top 5%": 0.488,
+    "top 10%": 0.6012,
+    "top 20%": 0.7375,
+    "top 50%": 0.9188
+  },
+  "top_count": {
+    "top 1%": 44,
+    "top 5%": 216,
+    "top 10%": 432,
+    "top 20%": 864,
+    "top 50%": 2160
+  },
+  "top_1_to_bottom_half": 183.5453,
+  "one_time_share": 0.3456,
+  "frequency_monetary_rank_correlation": 0.8057,
+  "grid": {
+    "R1 V1": 338,
+    "R1 V2": 347,
+    "R1 V3": 130,
+    "R1 V4": 43,
+    "R1 V5": 8,
+    "R2 V1": 144,
+    "R2 V2": 265,
+    "R2 V3": 239,
+    "R2 V4": 169,
+    "R2 V5": 63,
+    "R3 V1": 127,
+    "R3 V2": 223,
+    "R3 V3": 183,
+    "R3 V4": 186,
+    "R3 V5": 145,
+    "R4 V1": 84,
+    "R4 V2": 146,
+    "R4 V3": 150,
+    "R4 V4": 223,
+    "R4 V5": 243,
+    "R5 V1": 33,
+    "R5 V2": 93,
+    "R5 V3": 114,
+    "R5 V4": 185,
+    "R5 V5": 439
+  },
+  "segments": {
+    "Champions": {
+      "customers": 1090,
+      "share_of_customers": 0.2523,
+      "share_of_revenue": 0.6861,
+      "revenue": 5674120.25,
+      "median_days_since_last_order": 11.0,
+      "median_orders": 7.0,
+      "median_net_revenue": 2287.4
+    },
+    "Loyal": {
+      "customers": 778,
+      "share_of_customers": 0.1801,
+      "share_of_revenue": 0.1424,
+      "revenue": 1177445.63,
+      "median_days_since_last_order": 39.0,
+      "median_orders": 3.0,
+      "median_net_revenue": 913.795
+    },
+    "New or promising": {
+      "customers": 356,
+      "share_of_customers": 0.0824,
+      "share_of_revenue": 0.012,
+      "revenue": 99520.97,
+      "median_days_since_last_order": 18.0,
+      "median_orders": 1.0,
+      "median_net_revenue": 266.575
+    },
+    "Cooling": {
+      "customers": 350,
+      "share_of_customers": 0.081,
+      "share_of_revenue": 0.0124,
+      "revenue": 102913.64,
+      "median_days_since_last_order": 52.0,
+      "median_orders": 1.0,
+      "median_net_revenue": 281.935
+    },
+    "At risk": {
+      "customers": 652,
+      "share_of_customers": 0.1509,
+      "share_of_revenue": 0.1107,
+      "revenue": 915155.87,
+      "median_days_since_last_order": 127.0,
+      "median_orders": 3.0,
+      "median_net_revenue": 962.445
+    },
+    "Lost": {
+      "customers": 1094,
+      "share_of_customers": 0.2532,
+      "share_of_revenue": 0.0363,
+      "revenue": 300480.96,
+      "median_days_since_last_order": 219.0,
+      "median_orders": 1.0,
+      "median_net_revenue": 243.625
+    }
+  },
+  "retention": {
+    "new_cohorts_second_month_mean": 0.198,
+    "new_cohorts_second_month_min": 0.1482,
+    "new_cohorts_second_month_max": 0.2373,
+    "first_cohort_second_month": 0.3658,
+    "first_cohort_size": 883,
+    "new_cohorts_later_month_min": 0.1482,
+    "new_cohorts_later_month_max": 0.3671,
+    "cohorts_busiest_in_november": 9,
+    "cohorts_with_two_later_months": 9
+  },
+  "kmeans": {
+    "silhouette": {
+      "2": 0.4324,
+      "3": 0.3388,
+      "4": 0.3343,
+      "5": 0.3177,
+      "6": 0.3135,
+      "7": 0.3023,
+      "8": 0.3007
+    },
+    "best_k": 2,
+    "stability": {
+      "2": 1.0,
+      "3": 0.9918,
+      "4": 0.9932,
+      "5": 0.995,
+      "6": 0.946,
+      "7": 0.9555,
+      "8": 0.7385
+    },
+    "agreement_with_segments": 0.4874,
+    "clusters": {
+      "C1": {
+        "customers": 273,
+        "median_days_since_last_order": 4.0,
+        "median_orders": 17.0,
+        "median_net_revenue": 6434.77,
+        "share_of_revenue": 0.4789
+      },
+      "C2": {
+        "customers": 624,
+        "median_days_since_last_order": 29.0,
+        "median_orders": 7.0,
+        "median_net_revenue": 2589.425,
+        "share_of_revenue": 0.2387
+      },
+      "C3": {
+        "customers": 647,
+        "median_days_since_last_order": 10.0,
+        "median_orders": 4.0,
+        "median_net_revenue": 1028.0,
+        "share_of_revenue": 0.0962
+      },
+      "C4": {
+        "customers": 963,
+        "median_days_since_last_order": 87.0,
+        "median_orders": 3.0,
+        "median_net_revenue": 873.74,
+        "share_of_revenue": 0.1255
+      },
+      "C5": {
+        "customers": 817,
+        "median_days_since_last_order": 34.0,
+        "median_orders": 1.0,
+        "median_net_revenue": 291.36,
+        "share_of_revenue": 0.0301
+      },
+      "C6": {
+        "customers": 996,
+        "median_days_since_last_order": 239.0,
+        "median_orders": 1.0,
+        "median_net_revenue": 228.13,
+        "share_of_revenue": 0.0306
+      }
+    },
+    "segment_in_cluster": {
+      "Champions": {
+        "C1": 0.2468,
+        "C2": 0.3358,
+        "C3": 0.4073,
+        "C4": 0.0101,
+        "C5": 0.0,
+        "C6": 0.0
+      },
+      "Loyal": {
+        "C1": 0.0051,
+        "C2": 0.2494,
+        "C3": 0.2275,
+        "C4": 0.4216,
+        "C5": 0.0964,
+        "C6": 0.0
+      },
+      "New or promising": {
+        "C1": 0.0,
+        "C2": 0.0,
+        "C3": 0.073,
+        "C4": 0.0,
+        "C5": 0.927,
+        "C6": 0.0
+      },
+      "Cooling": {
+        "C1": 0.0,
+        "C2": 0.0,
+        "C3": 0.0,
+        "C4": 0.0171,
+        "C5": 0.98,
+        "C6": 0.0029
+      },
+      "At risk": {
+        "C1": 0.0,
+        "C2": 0.0982,
+        "C3": 0.0,
+        "C4": 0.8666,
+        "C5": 0.0,
+        "C6": 0.0353
+      },
+      "Lost": {
+        "C1": 0.0,
+        "C2": 0.0,
+        "C3": 0.0,
+        "C4": 0.0484,
+        "C5": 0.0631,
+        "C6": 0.8885
+      }
+    }
+  }
+}
